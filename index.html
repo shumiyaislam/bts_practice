@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<meta name="title" content="Web With Shumiya">
+	<meta name="description" content="Web With Shumiya">
+	<meta name="keywords" content="tutorial,html,css">
+	<meta name="robots" content="index, follow">
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<meta name="language" content="English">
+	<meta name="revisit-after" content="content=1 days">
+	<meta name="author" content="Shumiya Islam">
+	<title>Bootstrap 5 Example</title>
+	<!-- font links -->
+	
+	<!-- css links -->
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+	<div class="container-fluid p-3 bg-danger text-white text-center">
+  <h1>My First Bootstrap Page</h1>
+  <p>Resize this responsive page to see the effect!</p> 
+</div>
+  
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-sm-4">
+      <h3>Column 1</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+    </div>
+    <div class="col-sm-4">
+      <h3>Column 2</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+    </div>
+    <div class="col-sm-4">
+      <h3>Column 3</h3>        
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris...</p>
+    </div>
+  </div>
+</div>
+
+		<div class="container">
+		  <h1>My First Bootstrap Page</h1>
+		  <p>This part is inside a .container class.</p>
+		  <p>The .container class provides a responsive fixed width container.</p>
+		  <p>Resize the browser window to see that the container width will change at different breakpoints.</p>
+		</div>
+
+		<div class="container-fluid">
+		  <h1>My First Bootstrap Page</h1>
+		  <p>This part is inside a .container-fluid class.</p>
+		  <p>The .container-fluid class provides a full width container, spanning the entire width of the viewport.</p>     
+		</div>
+
+
+		<div class="container-fluid mt-3">
+		  <h1>Three equal width columns</h1>
+		  <p>Note: Try to add a new div with class="col" inside the row class - this will create four equal-width columns.</p>
+		  <div class="row">
+		    <div class="col p-3 bg-danger text-white">.col</div>
+		    <div class="col p-3 bg-dark text-white">.col</div>
+		    <div class="col p-3 bg-danger text-white">.col</div>
+		  </div>
+		</div>
+
+
+		<div class="container-fluid mt-3">
+		  <h1>Responsive Columns</h1>
+		  <p>Resize the browser window to see the effect.</p>
+		  <p>The columns will automatically stack on top of each other when the screen is less than 576px wide.</p>
+		  <div class="row">
+		    <div class="col-sm-3 p-3 bg-danger text-white">.col</div>
+		    <div class="col-sm-3 p-3 bg-dark text-white">.col</div>
+		    <div class="col-sm-3 p-3 bg-danger text-white">.col</div>
+		    <div class="col-sm-3 p-3 bg-dark text-white">.col</div>
+		  </div>
+		</div>
+
+
+		<div class="container-fluid mt-3">
+		  <h1>Two Unequal Responsive Columns</h1>
+		  <p>Resize the browser window to see the effect.</p>
+		  <p>The columns will automatically stack on top of each other when the screen is less than 576px wide.</p>
+		  <div class="row">
+		    <div class="col-sm-4 p-3 bg-danger text-white">.col</div>
+		    <div class="col-sm-8 p-3 bg-dark text-white">.col</div>
+		  </div>
+		</div>
+
+
+		<div class="container mt-3">
+		  <p>The font-size of each Bootstrap heading depends on the screen size. Try to resize the browser window to see the effect.</p>
+		  <h1>h1 Bootstrap heading</h1>
+		  <h2>h2 Bootstrap heading</h2>
+		  <h3>h3 Bootstrap heading</h3>
+		  <h4>h4 Bootstrap heading</h4>
+		  <h5>h5 Bootstrap heading</h5>
+		  <h6>h6 Bootstrap heading</h6>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h1>Display Headings</h1>
+		  <p>Display headings are used to stand out more than normal headings (larger font-size and lighter font-weight):</p>
+		  <h1 class="display-1">Display 1</h1>
+		  <h1 class="display-2">Display 2</h1>
+		  <h1 class="display-3">Display 3</h1>
+		  <h1 class="display-4">Display 4</h1>
+		  <h1 class="display-5">Display 5</h1>
+		  <h1 class="display-6">Display 6</h1>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h1>Highlight Text</h1>    
+		  <p>Use the mark element (or the .mark class) to <mark>highlight</mark> text.</p>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h1>Abbreviations</h1>
+		  <p>The abbr element is used to mark up an abbreviation or acronym:</p>
+		  <p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h1>Blockquotes</h1>
+		  <p>The blockquote element is used to present content from another source:</p>
+		  <blockquote class="blockquote">
+		    <p>For 50 years, WWF has been protecting the future of nature. The world's leading conservation organization, WWF works in 100 countries and is supported by 1.2 million members in the United States and close to 5 million globally.</p>
+		    <footer class="blockquote-footer">From WWF's website</footer>
+		  </blockquote>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h1>Description Lists</h1>    
+		  <p>The dl element indicates a description list:</p>
+		  <dl>
+		    <dt>Coffee</dt>
+		    <dd>- black hot drink</dd>
+		    <dt>Milk</dt>
+		    <dd>- white cold drink</dd>
+		  </dl>     
+		</div>
+
+
+		<div class="container mt-3">
+		  <h1>Code Snippets</h1>
+		  <p>Inline snippets of code should be embedded in the code element:</p>
+		  <p>The following HTML elements: <code>span</code>, <code>section</code>, and <code>div</code> defines a section in a document.</p>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h1>Keyboard Inputs</h1>
+		  <p>To indicate input that is typically entered via the keyboard, use the kbd element:</p>
+		  <p>Use <kbd>ctrl + p</kbd> to open the Print dialog box.</p>
+		</div>
+
+
+		<div class="container mt-3">
+		 	<h1>Multiple Code Lines</h1>
+			<p>For multiple lines of code, use the pre element:</p>
+			<pre>
+			Text in a pre element
+			is displayed in a fixed-width
+			font, and it preserves
+			both      spaces and
+			line breaks.
+			</pre>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Contextual Colors</h2>
+		  <p>Use the contextual classes to provide "meaning through colors":</p>
+		  <p class="text-muted">This text is muted.</p>
+		  <p class="text-primary">This text is important.</p>
+		  <p class="text-success">This text indicates success.</p>
+		  <p class="text-info">This text represents some information.</p>
+		  <p class="text-warning">This text represents a warning.</p>
+		  <p class="text-danger">This text represents danger.</p>
+		  <p class="text-secondary">Secondary text.</p>
+		  <p class="text-dark">This text is dark grey.</p>
+		  <p class="text-body">Default body color (often black).</p>
+		  <p class="text-light">This text is light grey (on white background).</p>
+		  <p class="text-white">This text is white (on white background).</p>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Opacity Text Colors</h2>
+		  <p>Add 50% opacity for black or white text with the .text-black-50 or .text-white-50 classes:</p>
+		  <p class="text-black-50">Black text with 50% opacity on white background</p>
+		  <p class="text-white-50 bg-dark">White text with 50% opacity on black background</p>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Contextual Backgrounds</h2>
+		  <p>Use the contextual background classes to provide "meaning through colors".</p>
+		  <div class="bg-primary p-3"></div>
+		  <div class="bg-success p-3"></div>
+		  <div class="bg-info p-3"></div>
+		  <div class="bg-warning p-3"></div>
+		  <div class="bg-danger p-3"></div>
+		  <div class="bg-secondary p-3"></div>
+		  <div class="bg-dark p-3"></div>
+		  <div class="bg-light p-3"></div>
+		</div>
+
+
+		<div class="container mt-3">
+			<h2>Background Color with Contrasting Text Color</h2>
+			<p class="text-bg-primary">This text is important.</p>
+			<p class="text-bg-success">This text indicates success.</p>
+			<p class="text-bg-info">This text represents some information.</p>
+			<p class="text-bg-warning">This text represents a warning.</p>
+			<p class="text-bg-danger">This text represents danger.</p>
+			<p class="text-bg-secondary">Secondary background color.</p>
+			<p class="text-bg-dark">Dark grey background color.</p>
+			<p class="text-bg-light">Light grey background color.</p>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Basic Table</h2>
+		  <p>The .table class adds basic styling (light padding and horizontal dividers) to a table:</p>            
+		  <table class="table">
+		    <thead>
+		      <tr>
+		        <th>Firstname</th>
+		        <th>Lastname</th>
+		        <th>Email</th>
+		      </tr>
+		    </thead>
+		    <tbody>
+		      <tr>
+		        <td>John</td>
+		        <td>Doe</td>
+		        <td>john@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>Mary</td>
+		        <td>Moe</td>
+		        <td>mary@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>July</td>
+		        <td>Dooley</td>
+		        <td>july@example.com</td>
+		      </tr>
+		    </tbody>
+		  </table>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Striped Rows</h2>
+		  <p>The .table-striped class adds zebra-stripes to a table:</p>            
+		  <table class="table table-striped">
+		    <thead>
+		      <tr>
+		        <th>Firstname</th>
+		        <th>Lastname</th>
+		        <th>Email</th>
+		      </tr>
+		    </thead>
+		    <tbody>
+		      <tr>
+		        <td>John</td>
+		        <td>Doe</td>
+		        <td>john@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>Mary</td>
+		        <td>Moe</td>
+		        <td>mary@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>July</td>
+		        <td>Dooley</td>
+		        <td>july@example.com</td>
+		      </tr>
+		    </tbody>
+		  </table>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Bordered Table</h2>
+		  <p>The .table-bordered class adds borders on all sides of the table and the cells:</p>            
+		  <table class="table table-bordered">
+		    <thead>
+		      <tr>
+		        <th>Firstname</th>
+		        <th>Lastname</th>
+		        <th>Email</th>
+		      </tr>
+		    </thead>
+		    <tbody>
+		      <tr>
+		        <td>John</td>
+		        <td>Doe</td>
+		        <td>john@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>Mary</td>
+		        <td>Moe</td>
+		        <td>mary@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>July</td>
+		        <td>Dooley</td>
+		        <td>july@example.com</td>
+		      </tr>
+		    </tbody>
+		  </table>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Hover Rows</h2>
+		  <p>The .table-hover class enables a hover state (grey background on mouse over) on table rows:</p>            
+		  <table class="table table-hover">
+		    <thead>
+		      <tr>
+		        <th>Firstname</th>
+		        <th>Lastname</th>
+		        <th>Email</th>
+		      </tr>
+		    </thead>
+		    <tbody>
+		      <tr>
+		        <td>John</td>
+		        <td>Doe</td>
+		        <td>john@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>Mary</td>
+		        <td>Moe</td>
+		        <td>mary@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>July</td>
+		        <td>Dooley</td>
+		        <td>july@example.com</td>
+		      </tr>
+		    </tbody>
+		  </table>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Black/Dark Table</h2>
+		  <p>The .table-dark class adds a black background to the table:</p>            
+		  <table class="table table-dark">
+		    <thead>
+		      <tr>
+		        <th>Firstname</th>
+		        <th>Lastname</th>
+		        <th>Email</th>
+		      </tr>
+		    </thead>
+		    <tbody>
+		      <tr>
+		        <td>John</td>
+		        <td>Doe</td>
+		        <td>john@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>Mary</td>
+		        <td>Moe</td>
+		        <td>mary@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>July</td>
+		        <td>Dooley</td>
+		        <td>july@example.com</td>
+		      </tr>
+		    </tbody>
+		  </table>
+		</div>
+
+
+		<div class="container mt-3">
+		  <h2>Dark Striped Table</h2>
+		  <p>Combine .table-dark and .table-striped to create a dark, striped table:</p>            
+		  <table class="table table-dark table-striped">
+		    <thead>
+		      <tr>
+		        <th>Firstname</th>
+		        <th>Lastname</th>
+		        <th>Email</th>
+		      </tr>
+		    </thead>
+		    <tbody>
+		      <tr>
+		        <td>John</td>
+		        <td>Doe</td>
+		        <td>john@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>Mary</td>
+		        <td>Moe</td>
+		        <td>mary@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>July</td>
+		        <td>Dooley</td>
+		        <td>july@example.com</td>
+		      </tr>
+		    </tbody>
+		  </table>
+		</div>
+
+
+
+		<div class="container mt-3">
+		  <h2>Hoverable Dark Table</h2>
+		  <p>The .table-hover class adds a hover effect (grey background color) on table rows:</p>            
+		  <table class="table table-dark table-hover">
+		    <thead>
+		      <tr>
+		        <th>Firstname</th>
+		        <th>Lastname</th>
+		        <th>Email</th>
+		      </tr>
+		    </thead>
+		    <tbody>
+		      <tr>
+		        <td>John</td>
+		        <td>Doe</td>
+		        <td>john@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>Mary</td>
+		        <td>Moe</td>
+		        <td>mary@example.com</td>
+		      </tr>
+		      <tr>
+		        <td>July</td>
+		        <td>Dooley</td>
+		        <td>july@example.com</td>
+		      </tr>
+		    </tbody>
+		  </table>
+		</div>
+
+    
+    <div class="container bg-light p-4 mt-4">
+
+
+    	<div class="row text-center">
+
+
+		<div class="col-4">
+		  <h2>Rounded Corners</h2>
+		  <img src="img/paris.jpg" class="img-fluid rounded" alt="paris"> 
+		</div>
+
+
+		<div class="col-4">
+		  <h2>Circle</h2>
+		  <img src="img/newyork.jpg" class=" rounded-circle" alt="newyork"> 
+		</div>
+
+
+		<div class="col-4">
+		  <h2>Thumbnail</h2>
+		  <img src="img/sanfran.jpg" class=" img-thumbnail" alt="sanfran"> 
+		</div>
+
+		</div>
+	</div>
+
+
+	<div class="container mt-3">
+	  <h2>Aligning images</h2>
+	  <p>Use the float classes to float the image to the left or to the right:</p> 
+	  <img src="img/paris.jpg" class="float-start" alt="Paris" width="304" height="236"> 
+	  <img src="img/paris.jpg" class="float-end" alt="Paris" width="304" height="236"> 
+	</div>
+
+
+	
+
+	<!-- js links -->
+	<script src="js/bootstrap.bundle.min.js"></script>
+	<script src="js/script.js"></script>
+</body>
+</html>
